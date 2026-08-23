@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/incidents_db
+    username: triage
+    password: triage123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.r2dbc.R2dbcAutoConfiguration
+
+slack:
+  webhook-url: ${SLACK_WEBHOOK_URL}
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+  endpoint:
+    prometheus:
+      access: unrestricted
+
+ollama:
+  url: ${OLLAMA_URL:http://localhost:11434}
