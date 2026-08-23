@@ -144,9 +144,15 @@ Java 17+, Maven, Docker, kubectl, kind, Helm, Ollama
 
 ### Slack Alerts
 _AI-generated incident alerts with severity colors posted to #all-devops channel_
+<img width="1804" height="886" alt="image" src="https://github.com/user-attachments/assets/88e3677e-4b3a-49b4-9197-589b95dee871" />
+
 
 ### Grafana Dashboard
 _Custom dashboard showing incident table with pod names, namespaces, AI root cause analysis, and fix recommendations_
+<img width="1804" height="886" alt="image" src="https://github.com/user-attachments/assets/26d4d980-a43a-46e0-908c-4faba2b9dc32" />
+
 
 ### Prometheus Targets
 _ServiceMonitor auto-discovery showing incident-watcher as UP target_
+<img width="1804" height="886" alt="image" src="https://github.com/user-attachments/assets/93bec7bc-4c33-4900-ad67-055009d15ecd" />
+
